@@ -1,6 +1,6 @@
 Welcome to the odbal wiki!
 
-Here's an example .ini file that something leveraging ODBAL would use to define parameter suffixes that identify CURSORS, OUT params, and FUNCTION return params:
+Here's an example .ini file that something leveraging ODBAL would use to define parameter suffixes that identify CURSORS, OUT params, and FUNCTION return params; any parameter name including one of the strings below would be identified as belonging to that group:
 
 `cursor_params[]=cursor`
 
